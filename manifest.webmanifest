@@ -1,0 +1,14 @@
+{
+  "name": "OFFEN – Architektur betreten",
+  "short_name": "OFFEN",
+  "start_url": "./#liste",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F2EE",
+  "theme_color": "#F4F2EE",
+  "lang": "de",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
